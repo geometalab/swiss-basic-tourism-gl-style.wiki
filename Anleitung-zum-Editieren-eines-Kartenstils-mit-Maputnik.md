@@ -56,6 +56,20 @@ Nun steht nichts mehr im Wege, eine schöne Karte zu entwerfen und sich mit den 
 
 ## Bereitstellen eigener Punktsignaturen (Icons, Sprites)
 
-tbd.
+Um eigene Signaturen (Icons, sog. "Sprites") zu verwenden, müssen Sie ihre "Sprites" auf einer Webseite hosten. In Maputnik müssen Sie dann diese Webseite hinterlegen, damit Maputnik von dort die "Sprites" holen kann. Maputnik wird dabei die zwei Dateien `sprite.json` und `sprite.png` suchen.
 
-Notiz: Kann man ev. https://www.mapbox.com/maki-icons/ verwenden?
+Ihr erster Schritt ist, die "Sprites" zu erstellen, die Sie verwenden möchten. Diese Bilder sollten Sie dann, in einem separatem Ordner, im SVG-Format abspeichern. Danach benötigen Sie das Werkzeug `Spritezero` um aus Ihren Bildern ein `sprite.json` und `sprite.png`zu erstellen. Für weitere Informationen, wie Sie `Spritezero` verwenden müssen, schauen Sie in der Dokumentation von [Mapbox](https://www.mapbox.com/mapbox-gl-js/style-spec/#sprite).
+
+Um schnell eine Webseite zu erstellen, auf der Sie ihre "Sprites" ablegen können, raten wir Ihnen Github Pages zu brauchen. Sie müssen lediglich die zwei Dateien, die Sie vorher mit `Spritezero` erstellt haben, hochladen. Danach aktivieren Sie "Pages" in den Github-Einstellungen und wählen den Branch aus, auf denen sich die zwei Dateien befinden.
+
+![](https://md.coredump.ch/uploads/upload_c1a8f1be5a442da288cd57191b4c5108.png)
+
+_Abbildung 6: Github-Pages aktivieren in den Einstellungen des Repositories_
+
+Nachdem Sie ihre Einstellungen speichern, wird Github eine Webseite generieren. An gleicher Stelle, wie in Abbildung 1, sollten Sie nun ein Link sehen mit der Sie auf ihre neu generierte Seite zugreifen können. Kopieren Sie sich diesen Link und gehen Sie zurück in ihren Maputnik-Editor. Fügen Sie den Link unter "Style Settings -> Sprite URL" ein. Nun können Sie ihre "Sprites" für Ihre Ebenen verwenden, indem Sie in das Feld neben "Pattern" klicken. Eine Auswahl an Sprites im Dropdown Menu sollten Ihnnen nun angezeigt werden.
+
+![](https://md.coredump.ch/uploads/upload_9cb4646c18d3e3f3ab2d29d45d3347ec.png)
+
+_Abbildung 7: Sprite auswählen im Maputnik-Editor unter "Pain properties"_
+
+Wenn Sie keine eigene "Sprites" erstellen möchten, können Sie auch die professionellen [Maki-Icons](https://www.mapbox.com/maki-icons/) von Mapbox brauchen!
